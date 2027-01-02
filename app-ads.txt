@@ -1,0 +1,16 @@
+google.com, pub-2463763559732826, DIRECT, f08c47fec0942fa0
+
+# ---- メディエーション（入札）の各社 ----
+# 各社のアカウントができたら、各社の管理画面に出る行をそのまま貼る（下の空欄の行は消す）。
+# くわしくは app-ads.README.md の「メディエーションの各社の行」。
+
+# AppLovin: AppLovin の管理画面 Account > General > App-ads.txt Info に出る行（形式: applovin.com, <ID>, DIRECT）
+# applovin.com, ＿＿＿＿, DIRECT
+
+# Unity Ads: Unity の管理画面 Monetization > Setup > Organization Settings > App-ads.txt の「Show full list」の全部の行
+# （Unity の行は管理画面の一覧をそのまま全部貼る。形は Unity が決める）
+# ownerdomain=＿＿＿＿
+# ＿＿＿＿（Unity の一覧）
+
+# Meta Audience Network: Meta の決まった形（Property ID または Business ID）
+# facebook.com, ＿＿＿＿, RESELLER, c3e20eee3f780d68
